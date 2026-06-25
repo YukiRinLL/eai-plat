@@ -1,0 +1,25 @@
+server:
+  port: 8081
+  servlet:
+    context-path: /eaiextend
+
+spring:
+  application:
+    name: eai-extend
+  datasource:
+    url: jdbc:h2:mem:eaiplat;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password: 
+    driver-class-name: org.h2.Driver
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+jwt:
+  secret: default-secret-key-for-eai-extend-12345678
+  expiration: 86400000
+
+eai:
+  platform:
+    url: http://localhost:8080/eaiplat

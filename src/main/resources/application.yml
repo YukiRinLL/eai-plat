@@ -15,3 +15,7 @@ spring:
     console:
       enabled: true
       path: /h2-console
+
+jwt:
+  secret: default-secret-key-for-eai-extend-12345678
+  expiration: 86400000
