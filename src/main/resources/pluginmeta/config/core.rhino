@@ -1,0 +1,12 @@
+
+var core = {
+    loadDataAuth: function() {
+        LOGGER.info("Loading data authorization...");
+        SESSION.setAttribute("DATA_AUTH_LOADED", true);
+        return true;
+    },
+    loadWarehouse: function() {
+        LOGGER.info("Loading warehouse info...");
+        return true;
+    }
+};

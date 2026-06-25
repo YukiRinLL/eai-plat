@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<process code="p_order_workflow" name="订单处理流程">
+    <segment>
+        <script type="javascript">
+            <content><![CDATA[
+                // 第一步：验证订单参数
+                var productId = context.get("product_id");
+                var quantity = context.get("quantity");
+                
+                if (!productId) {
+                    context.put("error", "product_id 必填");
+                    context.put("step", "validation_failed");
+                } else {
+                    context.put("step", "validation_success");
+                }
+            ]]></content>
+        </script>
+    </segment>
+    <segment>
+        <script type="javascript">
+            <content><![CDATA[
+                // 第二步：查询产品信息
+                var error = context.get("error");
+                if (error) {
+                    // 验证失败，跳过后续步骤
+                } else {
+                    var productId = context.get("product_id");
+                    var sql = "SELECT id, name, price FROM products WHERE id = " + productId;
+                    var result = plat.invokeStrictSqlNoSplitPage(sql);
+                    
+                    if (result.data && result.data.length > 0) {
+                        context.put("product", result.data[0]);
+                        context.put("step", "product_found");
+                    } else {
+                        context.put("error", "产品不存在");
+                        context.put("step", "product_not_found");
+                    }
+                }
+            ]]></content>
+        </script>
+    </segment>
+    <segment>
+        <script type="javascript">
+            <content><![CDATA[
+                // 第三步：计算总价并返回结果
+                var error = context.get("error");
+                if (error) {
+                    context.put("status", "error");
+                    context.put("message", error);
+                } else {
+                    var product = context.get("product");
+                    var quantity = parseInt(context.get("quantity") || "1");
+                    var totalPrice = product.PRICE * quantity;
+                    
+                    context.put("status", "success");
+                    context.put("order", {
+                        product_id: product.ID,
+                        product_name: product.NAME,
+                        quantity: quantity,
+                        total_price: totalPrice
+                    });
+                }
+            ]]></content>
+        </script>
+    </segment>
+</process>

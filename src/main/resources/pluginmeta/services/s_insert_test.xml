@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<service type="rhino" code="s_insert_test" description="插入测试表数据">
+    <service-config><![CDATA[
+        // 插入测试表数据服务
+        // 接收 name, description, status 参数
+        
+        var name = plat.req("name");
+        var description = plat.req("description") || "";
+        var status = plat.req("status") || "active";
+        
+        if (!name) {
+            var result = {
+                status: "error",
+                message: "name 参数必填"
+            };
+            result;
+        } else {
+            // 构建插入 SQL
+            var sql = "INSERT INTO test (name, description, status) VALUES ('" + name + "', '" + description + "', '" + status + "')";
+            
+            // 执行插入
+            var result = plat.invokeStrictSql(sql);
+            
+            // 返回结果
+            if (result.status == "success") {
+                result.message = "插入成功，影响行数: " + result.affectedRows;
+            }
+            
+            result;
+        }
+    ]]></service-config>
+</service>

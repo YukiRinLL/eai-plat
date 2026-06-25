@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<service type="rhino" code="s_user_login" description="用户登录服务">
+    <service-config><![CDATA[
+        // 用户登录服务
+        // 验证用户名和密码
+        
+        var username = plat.req("username");
+        var password = plat.req("password");
+        
+        if (!username || !password) {
+            var result = {
+                status: "error",
+                message: "用户名和密码必填"
+            };
+            result;
+        } else {
+            var sql = "SELECT id, username, email FROM users WHERE username = '" + username + "' AND password = '" + password + "'";
+            var queryResult = plat.invokeStrictSqlNoSplitPage(sql);
+            
+            if (queryResult.data && queryResult.data.length > 0) {
+                SESSION.setAttribute("user", queryResult.data[0]);
+                var result = {
+                    status: "success",
+                    message: "登录成功",
+                    user: queryResult.data[0]
+                };
+                result;
+            } else {
+                var result = {
+                    status: "error",
+                    message: "用户名或密码错误"
+                };
+                result;
+            }
+        }
+    ]]></service-config>
+</service>

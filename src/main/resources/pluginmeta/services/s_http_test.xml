@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<service type="rhino" code="s_http_test" description="HTTP 调用服务">
+    <service-config><![CDATA[
+        // HTTP 调用服务
+        // 演示 plat.httpGet 和 plat.httpPost 的使用
+        
+        var url = plat.req("url") || "https://httpbin.org/get";
+        
+        // 使用 httpGet 发送请求
+        var response = plat.httpGet(url);
+        
+        var result = {
+            status: "success",
+            statusCode: response.statusCode,
+            body: response.body
+        };
+        
+        result;
+    ]]></service-config>
+</service>

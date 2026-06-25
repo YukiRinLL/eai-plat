@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<service type="rhino" code="s_hello_world" description="Hello World 服务">
+    <service-config><![CDATA[
+        // Hello World 服务
+        // 接收 name 参数，返回问候消息
+        var name = plat.req("name") || "World";
+        
+        var result = {
+            status: "success",
+            message: "Hello, " + name + "!"
+        };
+        
+        result;
+    ]]></service-config>
+</service>

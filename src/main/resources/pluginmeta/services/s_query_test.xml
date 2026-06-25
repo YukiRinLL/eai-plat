@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<service type="rhino" code="s_query_test" description="查询测试表">
+    <service-config><![CDATA[
+        // 查询测试表服务
+        // 支持按 name 或 status 过滤
+        
+        var name = plat.req("name");
+        var status = plat.req("status");
+        
+        // 构建动态 SQL
+        var sql = "SELECT id, name, description, status, created_at FROM test";
+        var conditions = [];
+        
+        if (name) {
+            conditions.push("name LIKE '%" + name + "%'");
+        }
+        if (status) {
+            conditions.push("status = '" + status + "'");
+        }
+        
+        if (conditions.length > 0) {
+            sql += " WHERE " + conditions.join(" AND ");
+        }
+        
+        sql += " ORDER BY created_at DESC";
+        
+        // 执行查询
+        var result = plat.invokeStrictSqlNoSplitPage(sql);
+        
+        result;
+    ]]></service-config>
+</service>

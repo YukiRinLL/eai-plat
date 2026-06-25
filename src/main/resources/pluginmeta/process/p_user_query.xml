@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<process code="p_user_query" name="用户查询流程">
+    <segments>
+        <segment>
+            <script>
+                <content><![CDATA[
+                    context.put("step1", "查询用户");
+                    var sql = "SELECT id, username, email FROM users";
+                    var result = plat.invokeStrictSqlNoSplitPage(sql);
+                    context.put("users", result.get("data"));
+                    context.put("count", result.get("data").size());
+                ]]></content>
+            </script>
+        </segment>
+        <segment>
+            <script>
+                <content><![CDATA[
+                    context.put("step2", "处理结果");
+                    var count = context.get("count");
+                    context.put("message", "查询到 " + count + " 个用户");
+                ]]></content>
+            </script>
+        </segment>
+    </segments>
+</process>

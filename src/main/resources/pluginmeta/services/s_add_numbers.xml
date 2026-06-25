@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<service type="rhino" code="s_add_numbers" description="数字相加服务">
+    <service-config><![CDATA[
+        // 数字相加服务
+        // 接收 a 和 b 参数，返回相加结果
+        var a = parseInt(plat.req("a") || "0");
+        var b = parseInt(plat.req("b") || "0");
+        
+        var result = {
+            status: "success",
+            a: a,
+            b: b,
+            result: a + b
+        };
+        
+        result;
+    ]]></service-config>
+</service>

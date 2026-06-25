@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<service type="rhino" code="s_use_session" description="Session 使用示例">
+    <service-config><![CDATA[
+        // Session 使用示例
+        // 演示 SESSION 对象的 setAttribute 和 getAttribute
+        
+        var key = plat.req("key") || "default_key";
+        var value = plat.req("value");
+        
+        if (value) {
+            // 设置会话属性
+            SESSION.setAttribute(key, value);
+        }
+        
+        // 获取会话属性
+        var storedValue = SESSION.getAttribute(key);
+        
+        var result = {
+            status: "success",
+            key: key,
+            storedValue: storedValue,
+            allAttributes: SESSION.getAttributes()
+        };
+        
+        result;
+    ]]></service-config>
+</service>

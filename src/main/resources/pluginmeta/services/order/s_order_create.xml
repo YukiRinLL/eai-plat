@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<service type="rhino" code="s_order_create" description="创建订单服务">
+    <service-config><![CDATA[
+        // 创建订单服务
+        // 接收 product_id, quantity 参数
+        
+        var productId = plat.req("product_id");
+        var quantity = parseInt(plat.req("quantity") || "1");
+        
+        if (!productId) {
+            var result = {
+                status: "error",
+                message: "product_id 参数必填"
+            };
+            result;
+        } else {
+            // 查询产品信息
+            var productSql = "SELECT id, name, price, stock FROM products WHERE id = " + productId;
+            var productResult = plat.invokeStrictSqlNoSplitPage(productSql);
+            
+            if (!productResult.data || productResult.data.length == 0) {
+                var result = {
+                    status: "error",
+                    message: "产品不存在"
+                };
+                result;
+            } else {
+                var product = productResult.data[0];
+                var totalPrice = product.PRICE * quantity;
+                
+                var result = {
+                    status: "success",
+                    message: "订单创建成功",
+                    order: {
+                        product_id: productId,
+                        product_name: product.NAME,
+                        quantity: quantity,
+                        unit_price: product.PRICE,
+                        total_price: totalPrice
+                    }
+                };
+                result;
+            }
+        }
+    ]]></service-config>
+</service>
