@@ -155,7 +155,7 @@ public class ServiceRegistry {
     }
     
     /**
-     * SQL 类型服务执行（占位实现，当前返回空列表），可参考 eai-plat 中的实现继续扩展
+     * SQL 类型服务执行（占位实现，当前返回空列表）
      */
     private Object executeSqlService(ServiceDefinition service, Map<String, Object> params) {
         LOGGER.info("Executing SQL service: {}", service.getCode());

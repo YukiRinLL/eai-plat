@@ -6,7 +6,7 @@ import java.util.concurrent.ConcurrentMap;
 /**
  * 流程上下文接口 ProcessContext
  * 
- * 定义流程执行过程中传递数据的标准接口，类似于 eai-plat 中的流程上下文概念
+ * 定义流程执行过程中传递数据的标准接口
  * 
  * 核心特点：
  * - 线程隔离：实现类使用 ThreadLocal 保证每个线程拥有独立的数据空间

@@ -44,7 +44,7 @@ public class PlatObject {
     }
 
     /**
-     * 带参数服务调用，对应 eai-plat 中的 plat.invokeService
+     * 带参数服务调用
      */
     public Object invokeService(String serviceCode, Map<String, Object> params) {
         LOGGER.info("Calling service: {}", serviceCode);
@@ -52,7 +52,7 @@ public class PlatObject {
     }
 
     /**
-     * 执行 SQL 查询（不分页），返回 data 列表，模拟 eai-plat 的 invokeStrictSqlNoSplitPage
+     * 执行 SQL 查询（不分页），返回 data 列表
      */
     public Map<String, Object> invokeStrictSqlNoSplitPage(String sql) {
         LOGGER.info("Executing SQL: {}", sql);
@@ -68,7 +68,7 @@ public class PlatObject {
     }
 
     /**
-     * 执行严格 SQL（可用于非查询语句），与 eai-plat 中保持概念一致
+     * 执行严格 SQL（可用于非查询语句）
      */
     public Map<String, Object> invokeStrictSql(String sql) {
         LOGGER.info("Executing strict SQL: {}", sql);
@@ -84,7 +84,7 @@ public class PlatObject {
     }
 
     /**
-     * 获取请求参数，对应 eai-plat 的 plat.req
+     * 获取请求参数
      */
     public String req(String key) {
         Object value = requestParams.get(key);
@@ -92,14 +92,14 @@ public class PlatObject {
     }
 
     /**
-     * 获取原始参数值，对应 eai-plat 的 plat.paraValue
+     * 获取原始参数值
      */
     public Object paraValue(String key) {
         return requestParams.get(key);
     }
 
     /**
-     * HTTP 通用调用工具，对应 eai-plat 中的 httpUtils（简化版）
+     * HTTP 通用调用工具
      * options:
      *  - url: 请求地址
      *  - method: GET/POST
@@ -136,7 +136,7 @@ public class PlatObject {
     }
 
     /**
-     * 执行流程（不带参数），对应 eai-plat 的流程引擎入口
+     * 执行流程（不带参数）
      */
     public Object executeProcess(String processCode) {
         return executeProcess(processCode, null);

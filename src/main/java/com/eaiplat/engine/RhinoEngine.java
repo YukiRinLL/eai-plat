@@ -8,10 +8,10 @@ import java.util.Map;
 /**
  * Rhino JavaScript 引擎封装
  * 
- * 使用 JDK 内置的 Rhino 引擎执行 JavaScript 脚本，
+ * 使用 Rhino 引擎执行 JavaScript 脚本，
  * 支持将 Java 对象绑定到 JavaScript 上下文中，实现 Java-JS 互操作
  * 
- * 对应 eai-plat 中的脚本执行核心
+ * 核心脚本执行引擎
  */
 public class RhinoEngine {
     

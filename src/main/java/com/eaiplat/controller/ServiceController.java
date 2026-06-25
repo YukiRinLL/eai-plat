@@ -12,7 +12,7 @@ import java.util.Map;
 /**
  * REST API 控制器
  * 
- * 提供服务调用和流程执行的 HTTP 接口，对应 eai-plat 的前端访问入口
+ * 提供服务调用和流程执行的 HTTP 接口
  * 
  * API 路由：
  * - /api/service/{code}    - 调用服务（GET/POST）

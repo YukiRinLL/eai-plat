@@ -4,9 +4,9 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 /**
- * eai-plat 启动类
+ * EAI Platform 启动类
  * 
- * 基于 eai-plat 核心机制构建的最小版本实验项目，包含：
+ * 轻量级企业应用集成平台，包含：
  * - Rhino JavaScript 引擎集成
  * - XML 配置驱动的服务注册机制
  * - ProcessContext 流程上下文（ThreadLocal 线程隔离）

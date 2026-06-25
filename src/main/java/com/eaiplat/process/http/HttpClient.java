@@ -22,7 +22,7 @@ import java.util.Map;
  * 
  * 基于 Apache HttpClient 封装，提供简洁的 GET/POST 请求方法
  * 
- * 对应 eai-plat 中的 HTTP 调用能力，支持：
+ * 支持：
  * - GET 请求（可选带请求头）
  * - POST 请求（JSON 格式请求体，可选带请求头）
  */

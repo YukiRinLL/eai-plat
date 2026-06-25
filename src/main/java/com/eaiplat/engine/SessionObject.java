@@ -8,7 +8,7 @@ import java.util.Map;
  * 
  * 在 Rhino 脚本中通过 SESSION 全局变量访问，用于存储和获取会话级别的数据
  * 
- * 对应 eai-plat 中的 SESSION 对象，本版本简化为内存 Map 存储
+ * 本版本简化为内存 Map 存储
  */
 public class SessionObject {
     
