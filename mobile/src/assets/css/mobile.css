@@ -1,0 +1,33 @@
+.tiny-form{
+	padding: 10px;
+}
+.tiny-form div{
+	display: flex;
+}
+.tiny-form-item .tiny-form-item__label{
+	width: 30% ;
+}
+/* [data="mobile"] .tiny-layout .tiny-form-item__label{
+	width: 46% !important;
+} */
+.tiny-form-item .tiny-form-item__content{
+	width: 70%;
+	text-align: center;
+
+}
+.tiny-select__tags-group,
+.tiny-numeric__input,
+.tiny-numeric-display-only,
+.tiny-numeric__input-inner{
+	width: 100%;
+}
+
+.tiny-button{
+	margin-right: 0;
+}
+.tiny-row{
+	padding: 0;
+}
+[data-theme="ford"] .tiny-row .tiny-col{
+	padding: 0 !important;
+}

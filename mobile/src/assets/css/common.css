@@ -1,0 +1,67 @@
+/* fade-transform */
+.fade-transform-leave-active,
+.fade-transform-enter-active {
+  transition: all 0.2s;
+}
+.fade-transform-enter-from {
+  opacity: 0;
+  transition: all 0.2s;
+  transform: translateX(-30px);
+}
+.fade-transform-leave-to {
+  opacity: 0;
+  transition: all 0.2s;
+  transform: translateX(30px);
+}
+
+
+.jl-bg-white {
+  background: #ffffff;
+}
+.paddingLR-10 {
+  padding:0 10px;
+}
+.marginTop-10 {
+  margin-top: 10px;
+}
+
+.jl-bg-white + .tiny-grid.h-full {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.jl-white-wrapper .tiny-tabs__header,.jl-white-pannel{
+  background: var(--tv-base-color-common-1);
+  padding: 10px;
+}
+.jl-white-wrapper .tiny-tabs__header {
+  border-radius: 4px 4px 0 0;
+}
+  .jl-white-wrapper .tiny-collapse .tiny-collapse-item{
+  background: var(--tv-base-color-common-1);
+  padding: 10px;
+  border-radius: 4px;
+}
+.jl-white-wrapper .tiny-collapse .tiny-collapse-item + .tiny-collapse-item{
+  margin-top: var(--tv-block-space);
+}
+.jl-white-wrapper .tiny-layout+.tiny-layout{
+  margin-top: var(--tv-block-space);
+}
+.jl-table-action-icon {
+  cursor: pointer;
+  display: inline-block;
+  padding: 4px;
+  /* 确保在表格编辑模式下图标可被点击，不被编辑覆盖层阻挡 */
+  position: relative;
+  z-index: 5;
+  pointer-events: auto;
+}
+
+.jl-link{
+  color: var(--tv-base-color-brand);
+  cursor: pointer;
+}
+.tiny-modal__wrapper.type__alert .tiny-modal__box, .tiny-modal__wrapper.type__confirm .tiny-modal__box {
+  left: 50% !important;
+}

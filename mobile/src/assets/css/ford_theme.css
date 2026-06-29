@@ -1,0 +1,411 @@
+/* ford主题变量 */
+[data-theme="ford"] {
+  --tv-base-color-brand: #00095b;
+  --tv-base-color-brand-4: #066fef;
+  --tv-base-color-brand-5: #fff;
+  --tv-base-color-brand-8: #fff;
+  --tv-base-color-brand-2: #d1d5db;
+  --tv-base-color-error-6: #ea580c;
+  --tv-base-color-brand-6: var(--tv-base-color-brand);
+  --tv-base-color-brand-14: #00142e;
+  --menu-bg-color: #ebebeb;
+  --tv-base-color-line-1: #c3c3c3;
+  --tv-base-color-brand: #00095b;
+  --tv-base-color-brand-4: #69aafa;
+  --tv-base-color-brand-5: #066fef;
+  --tv-base-color-brand-6: #1f3c9a;
+  --tv-base-color-brand-7: #00095b;
+  --tv-base-color-brand-8: #00142e;
+  --tv-base-color-brand-9: #00142e;
+  --tv-base-color-brand-10: #00142e;
+  --tv-base-color-info-4: #69aafa;
+  --tv-base-color-info-5: #066fef;
+  --tv-base-color-info-6: #1f3c9a;
+  --tv-base-color-info-7: #00095b;
+  --tv-base-color-info-8: #00142e;
+  --tv-base-color-info-9: #00142e;
+  --tv-base-color-info-10: #00142e;
+  --tv-Drawer-bg-color: #f5f5f5;
+  --tv-block-space: 6px;
+}
+
+/**
+按照福特的按钮要求
+1. primary按钮----------主要按钮
+    1.1 背景颜色：#00095B
+    1.2 文字颜色：#fff
+    1.3 边框颜色：#00095B
+2. info按钮-------------次要按钮
+    2.1 背景颜色：transparent
+    2.2 文字颜色：#00095B
+    2.3 边框颜色：#00095B
+3、disabled按钮----------禁用按钮
+    3.1 背景颜色：#d1d5db
+    3.2 文字颜色：#9ca3af
+    3.3 边框颜色：#d1d5db
+*/
+/*聚焦按钮*/
+[data-theme="ford"] .tiny-button {
+  box-sizing: border-box;
+}
+[data-theme="ford"] .tiny-button.is-active,
+[data-theme="ford"] .tiny-button:active,
+[data-theme="ford"] .tiny-button:focus {
+  border: 2px solid var(--tv-base-color-brand-4) !important;
+}
+
+/*主要*/
+[data-theme="ford"] .tiny-button.tiny-button--primary.is-active {
+  background-color: var(--tv-base-color-brand-14) !important;
+}
+
+/*次要按钮*/
+[data-theme="ford"] .tiny-button.tiny-button--info:hover,
+[data-theme="ford"] .button-group-menu-wrapper:hover,
+[data-theme="ford"] .button-group-menu-wrapper:hover .button-group-menu-trigger,
+[data-theme="ford"] .popup-search-wrapper:hover .fake-select-label {
+  background-color: transparent !important;
+  color: var(--tv-base-color-brand-4) !important;
+}
+[data-theme="ford"] .button-group-menu-trigger,
+[data-theme="ford"] .popup-search-wrapper .fake-select-label {
+  color: var(--tv-base-color-brand) !important;
+}
+[data-theme="ford"] .fake-select {
+  border: 1px solid var(--tv-base-color-brand-2) !important;
+}
+[data-theme="ford"] .trigger-arrow svg {
+  height: 1em !important;
+  width: 1em !important;
+}
+[data-theme="ford"] .tiny-button.tiny-button--info:hover > svg > path,
+[data-theme="ford"] .popup-search-wrapper:hover .fake-select > svg {
+  fill: var(--tv-base-color-brand-4) !important;
+}
+
+[data-theme="ford"] .tiny-button.tiny-button--info:focus {
+  background-color: transparent !important;
+  color: var(--tv-base-color-brand-14) !important;
+}
+
+[data-theme="ford"] .tiny-button.tiny-button--info:hover,
+[data-theme="ford"] .button-group-menu-wrapper:hover,
+[data-theme="ford"] .popup-search-wrapper:hover > .fake-select {
+  border: 1px solid var(--tv-base-color-brand-4) !important;
+}
+
+/*危险按钮*/
+/*禁用按钮*/
+[data-theme="ford"]
+  .tiny-button.is-disabled.is-disabled.is-disabled.is-disabled.is-disabled,
+[data-theme="ford"]
+  .tiny-button.is-loading.is-loading.is-loading.is-loading.is-loading,
+[data-theme="ford"]
+  .tiny-button[disabled][disabled][disabled][disabled][disabled],
+[data-theme="ford"]
+  .tiny-button.is-disabled.tiny-button--info:hover
+  > svg
+  > path,
+[data-theme="ford"] .tiny-button.is-disabled > svg > path {
+  color: var(--tv-Button-text-color-disabled) !important;
+  background-color: var(--tv-Button-bg-color-disabled) !important;
+  border-color: var(--tv-Button-border-color-disabled) !important;
+  fill: var(--tv-Button-icon-color-disabled) !important;
+  cursor: not-allowed;
+}
+
+/*输入框*/
+[data-theme="ford"] .tiny-form-item .tiny-input__inner,
+[data-theme="ford"] .tiny-form-item .tiny-input.is-disabled .tiny-input__inner,
+[data-theme="ford"] .tiny-form-item .tiny-textarea__inner {
+  border: 1px solid var(--tv-base-color-brand-2) !important;
+  border-radius: var(--tv-border-radius-sm) !important;
+}
+
+
+[data-theme="ford"] .tiny-form-item .tiny-textarea__inner:hover {
+  border-color: var(--tv-base-color-brand) !important;
+}
+
+[data-theme="ford"] .tiny-form-item .tiny-input__inner:focus,
+[data-theme="ford"]
+  .tiny-form-item
+  .tiny-textarea__inner:focus
+  [data-theme="ford"]
+  .tiny-input.is-active
+  .tiny-input__inner,
+[data-theme="ford"] .tiny-input__inner:focus {
+  border-color: var(--tv-base-color-brand-4) !important;
+  border-width: 2px !important;
+}
+[data-theme="ford"] .tiny-numeric__input-inner:focus {
+  border-color: var(--tv-base-color-brand-4) !important;
+  border-width: 2px !important;
+}
+[data-theme="ford"] .tiny-form-item .tiny-input__inner,
+[data-theme="ford"] .tiny-form-item .tiny-input.is-disabled .tiny-input__inner,
+[data-theme="ford"] .tiny-form-item .tiny-textarea__inner {
+  color: var(--tv-base-color-brand-14) !important;
+}
+
+/*单选*/
+[data-theme="ford"]
+  .tiny-grid-radio
+  > input:checked
+  + .tiny-grid-radio__icon::after,
+[data-theme="ford"] .tiny-radio__input.is-checked .tiny-radio__inner:after {
+  background: var(--tv-base-color-brand-4) !important;
+}
+
+[data-theme="ford"] .tiny-grid-radio > input:checked + .tiny-grid-radio__icon,
+[data-theme="ford"] .tiny-radio__input.is-checked .tiny-radio__inner,
+[data-theme="ford"] .tiny-radio__inner:hover {
+  border-color: var(--tv-base-color-brand-4) !important;
+}
+
+[data-theme="ford"]
+  .tiny-grid-radio
+  > input
+  + .tiny-grid-radio__icon
+  > svg:hover,
+[data-theme="ford"]
+  .tiny-grid-checkbox
+  > input:checked
+  + .tiny-grid-checkbox__icon
+  > svg.icon-checked-sur,
+[data-theme="ford"]
+  .tiny-grid-checkbox
+  > input
+  + .tiny-grid-checkbox__icon
+  > svg:hover,
+[data-theme="ford"]
+  .tiny-grid
+  .tiny-grid-checkbox.is__indeterminate
+  > input:not(:checked)
+  + .tiny-grid-checkbox__icon
+  > svg {
+  fill: var(--tv-base-color-brand-4) !important;
+}
+
+[data-theme="ford"]
+  .tiny-grid
+  .tiny-grid-body__column.col__ellipsis:not(.col__actived)
+  .tiny-grid-cell
+  > .tiny-grid-checkbox,
+[data-theme="ford"]
+  .tiny-grid
+  .tiny-grid-footer__column.col__ellipsis:not(.col__actived)
+  .tiny-grid-cell
+  > .tiny-grid-checkbox,
+[data-theme="ford"]
+  .tiny-grid
+  .tiny-grid-header__column.col__ellipsis:not(.col__actived)
+  .tiny-grid-cell
+  > .tiny-grid-checkbox {
+  overflow: visible;
+}
+[data-theme="ford"]
+  .tiny-grid
+  .tiny-grid-body__column.col__selection
+  .tiny-grid-cell:has(> .tiny-grid-checkbox),
+[data-theme="ford"] .tiny-grid .tiny-grid-header__column.col__selection .tiny-grid-cell:has(>.tiny-grid-checkbox) {
+  line-height: 1.8;
+}
+[data-theme="ford"]
+  .tiny-grid
+  .tiny-button.tiny-button--text:not(.is-only-icon):not(.is-icon),
+[data-theme="ford"] .tiny-grid .tiny-button.tiny-button--text.is-icon {
+  color: var(--tv-base-color-brand-4);
+}
+
+[data-theme="ford"] .tiny-grid-filter-wrapper{
+   display: none !important;
+}
+
+[data-theme="ford"] .tiny-form--inline .tiny-row .tiny-form-item,
+[data-theme="ford"] .tiny-dialog-box .tiny-layout .tiny-form-item {
+  flex-direction: column !important;
+}
+[data-theme="ford"] .tiny-layout .tiny-form-item__label {
+  /* width: 100% !important; */
+  text-align: left !important;
+}
+[data-theme="ford"]
+  .tiny-grid-checkbox
+  > input
+  + .tiny-grid-checkbox__icon
+  > svg {
+  transform: translate(-50%, -54%);
+}
+[data-theme="ford"] .tiny-tabs__item > div {
+  gap: 6px;
+}
+[data-theme="ford"] .tiny-form-item .tiny-form-item__content {
+  display: block;
+}
+[data-theme="ford"] .tiny-drawer__header-wrapper {
+  border-bottom: 1px solid var(--tv-base-color-line-1);
+}
+[data-theme="ford"]
+  .tiny-drawer
+  .tiny-drawer__main
+  .tiny-drawer__box
+  .tiny-drawer__header-wrapper
+  .tiny-drawer__header {
+  background: transparent;
+}
+[data-theme="ford"]
+  .tiny-drawer
+  .tiny-drawer__main
+  .tiny-drawer__box
+  .tiny-drawer__header-wrapper
+  .tiny-drawer__headerbtn {
+  top: 14px;
+}
+
+[data-theme="ford"] .tiny-collapse-item {
+  --tv-CollapseItem-bg-color: transparent;
+  border-top: none;
+}
+[data-theme="ford"] .tiny-collapse-item + .tiny-collapse-item {
+  margin-top: var(--tv-block-space);
+}
+
+[data-theme="ford"] .tiny-collapse-item .tiny-collapse-item__header {
+  padding: 0;
+  border-bottom: 1px solid var(--tv-base-color-common-4);
+}
+[data-theme="ford"]
+  .tiny-collapse-item__header.is-active
+  > .tiny-collapse-item__word-overflow,
+[data-theme="ford"]
+  .tiny-collapse-item__header.is-active
+  > .tiny-collapse-item__arrow.is-active
+  > svg {
+  fill: var(--tv-base-color-brand) !important;
+  color: var(--tv-base-color-brand) !important;
+  font-weight: var(--tv-font-weight-bold) !important;
+}
+[data-theme="ford"] .tiny-collapse-item__header {
+  position: relative;
+}
+[data-theme="ford"]
+  .tiny-collapse-item__header
+  .tiny-collapse-item__word-overflow {
+  position: relative;
+  overflow: visible;
+}
+[data-theme="ford"]
+  .tiny-collapse-item__header
+  .tiny-collapse-item__word-overflow::after {
+  content: "";
+  position: absolute;
+  bottom: -10px; /* 覆盖默认边框 */
+  left: -22px;
+  width: calc(100% + 24px); /* icon宽度 + title宽度 + 间距 */
+  height: 2.5px; /* 加粗效果 */
+  background: var(--tv-base-color-brand);
+}
+[data-theme="ford"] .tiny-collapse-item__content {
+  padding-top: 10px;
+  padding-bottom: 2px;
+  padding-left: 0;
+}
+[data-theme="ford"] .jl-white-wrapper .tiny-collapse-item__content {
+  padding: 10px 0 0;
+}
+/* [data-theme="ford"] .tiny-form-item--default{
+    margin-bottom:0  !important ;
+}
+*/
+[data-theme="ford"]  .tiny-row .tiny-col {
+  padding-left: 0 !important; 
+}
+[data-theme="ford"] .tiny-collapse-item__content .tiny-row {
+  -padding-bottom: 0 !important;
+  padding-left: 0 !important;
+}
+
+[data-theme="ford"] .table-avatar {
+  display: flex;
+  gap: 10px;
+  min-height: 20px;
+}
+[data-theme="ford"] .tiny-drawer .tiny-drawer__main {
+  background-color: #f5f5f5 !important;
+}
+[data-theme="ford"]
+  .tiny-drawer
+  .tiny-drawer__main
+  .tiny-drawer__box
+  .tiny-drawer__body {
+  padding: 12px !important;
+}
+[data-theme="ford"] .jl-toolbar {
+  padding: 2px;
+}
+[data-theme="ford"] .jl-toolbar:has(.order-process) {
+  padding: 8px;
+}
+[data-theme="ford"] .tiny-drawer__header {
+  margin-left: 10px !important;
+}
+[data-theme="ford"] .tiny-tiny-drawer__title {
+  color: var(--tv-base-color-brand);
+}
+[data-theme="ford"] .jl-tabs.jl-card > .tiny-tabs__header {
+  margin-top: -10px;
+}
+[data-theme="ford"] .jl-card .tiny-grid > .tiny-grid {
+  padding: 0 !important;
+}
+[data-theme="ford"] .tiny-tabs__content {
+  margin-top: 0px !important;
+}
+[data-theme="ford"] .resize-bar {
+  background: transparent !important;
+  top: -2px !important;
+}
+[data-theme="ford"] .resize-bar {
+  background: transparent !important;
+  top: -2px !important;
+}
+[data-theme="ford"] .tiny-grid-toolbar {
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+[data-theme="ford"] .tiny-grid-toolbar.paddingLR-10 {
+  padding: 0 10px;
+}
+[data-theme="ford"] .tiny-collapse-item__header .tiny-collapse-item__arrow {
+  margin-right: 6px;
+}
+ 
+[data-theme="ford"] .col-lg-24, 
+[data-theme="ford"] .col-md-24, 
+[data-theme="ford"] .col-sm-24, 
+[data-theme="ford"] .col-xl-24, 
+[data-theme="ford"] .col-xs-24 {
+  padding-left: 0;
+  padding-right: 0;
+} 
+/*dialog*/
+[data-theme="ford"] .tiny-dialog-box .tiny-dialog-box__header {
+  background-color: var(--tv-Drawer-bg-color);
+  border-bottom: 1px solid var(--tv-base-color-line-1);
+  padding: 12px;
+}
+[data-theme="ford"] .tiny-dialog-box .tiny-dialog-box__footer {
+  border-top: 1px solid #e4e4e4;
+  padding: 12px;
+}
+[data-theme="ford"] .tiny-dialog-box .tiny-dialog-box__body {
+  padding: 12px;
+}
+/*---------导入文件删除按钮----------*/
+[data-theme="ford"] .tiny-upload-list__item .tiny-svg.icon-close{
+  display: inline-block;
+}
+.tiny-drawer .tiny-drawer__title{
+	font-size: 18px !important;
+}

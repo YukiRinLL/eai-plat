@@ -1,0 +1,1 @@
+export const DESIGNER_URL = import.meta.env.VITE_DESIGNER_URL

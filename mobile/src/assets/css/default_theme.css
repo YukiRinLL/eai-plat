@@ -1,0 +1,798 @@
+:host,
+:root {
+  --menu-bg-color: #063d44;
+  --tv-base-color-brand: #0e636f;
+  --tv-base-color-brand-1: #f0f7ff;
+  --tv-base-color-brand-2: #d0ebee;
+  --tv-base-color-brand-3: #d0ebee;
+  --tv-base-color-brand-4: #9fd6db;
+  --tv-base-color-brand-5: #5fb8c0;
+  --tv-base-color-brand-6: #2a99a3;
+  --tv-base-color-brand-7: #06666f;
+  --tv-base-color-brand-8: #05535b;
+  --tv-base-color-brand-9: #033f45;
+  --tv-base-color-brand-10: #022c30;
+  --tv-base-color-brand-11: #3d6899;
+  --tv-base-color-brand-12: #7fa6d4;
+  --tv-base-color-brand-13: #b6d4f2;
+  --tv-base-color-common-1: #ffffff;
+  --tv-base-color-common-2: #fafafa;
+  --tv-base-color-common-3: #f5f5f5;
+  --tv-base-color-common-4: #f0f0f0;
+  --tv-base-color-common-5: #e6e6e6;
+  --tv-base-color-common-6: #dbdbdb;
+  --tv-base-color-common-7: #c2c2c2;
+  --tv-base-color-common-8: #9ea5ae;
+  --tv-base-color-common-9: #595959;
+  --tv-base-color-common-10: #44464e;
+  --tv-base-color-common-11: #2b2c2d;
+  --tv-base-color-common-12: #000000;
+  --tv-base-color-success-1: #edf7df;
+  --tv-base-color-success-2: #daf2bb;
+  --tv-base-color-success-3: #b9e683;
+  --tv-base-color-success-4: #9edb58;
+  --tv-base-color-success-5: #7dcc29;
+  --tv-base-color-success-6: #5cb300;
+  --tv-base-color-success-7: #4b9902;
+  --tv-base-color-success-8: #3c8001;
+  --tv-base-color-success-9: #2e6600;
+  --tv-base-color-success-10: #1f4700;
+  --tv-base-color-success-11: #628c38;
+  --tv-base-color-success-12: #a2c777;
+  --tv-base-color-success-13: #d2e6b8;
+  --tv-base-color-success-14: #e6f2d5;
+  --tv-base-color-error-1: #fff1f0;
+  --tv-base-color-error-2: #fce2e0;
+  --tv-base-color-error-3: #faa7a3;
+  --tv-base-color-error-4: #fa8682;
+  --tv-base-color-error-5: #f76360;
+  --tv-base-color-error-6: #f23030;
+  --tv-base-color-error-7: #bf0a1c;
+  --tv-base-color-error-8: #a3171c;
+  --tv-base-color-error-9: #78080e;
+  --tv-base-color-error-10: #4d0005;
+  --tv-base-color-error-11: #a64242;
+  --tv-base-color-error-12: #f2c5c2;
+  --tv-base-color-error-13: #fce3e1;
+  --tv-base-color-warn-1: #fff4e8;
+  --tv-base-color-warn-2: #ffebd1;
+  --tv-base-color-warn-3: #fcd5a4;
+  --tv-base-color-warn-4: #fcbc72;
+  --tv-base-color-warn-5: #ff9a2e;
+  --tv-base-color-warn-6: #ff8800;
+  --tv-base-color-warn-7: #d96900;
+  --tv-base-color-warn-8: #a64d00;
+  --tv-base-color-warn-9: #733400;
+  --tv-base-color-warn-10: #4d2201;
+  --tv-base-color-warn-11: #9e6d3f;
+  --tv-base-color-warn-12: #d6a981;
+  --tv-base-color-warn-13: #f2d8c2;
+  --tv-base-color-warn-secondary-1: #ffb700;
+  --tv-base-color-info-1: #f0f7ff;
+  --tv-base-color-info-2: #deecff;
+  --tv-base-color-info-3: #d0ebee;
+  --tv-base-color-info-4: #9fd6db;
+  --tv-base-color-info-5: #5fb8c0;
+  --tv-base-color-info-6: #2a99a3;
+  --tv-base-color-info-7: #06666f;
+  --tv-base-color-info-8: #05535b;
+  --tv-base-color-info-9: #033f45;
+  --tv-base-color-info-10: #022c30;
+  --tv-base-color-info-11: #3d6899;
+  --tv-base-color-info-12: #7fa6d4;
+  --tv-base-color-info-13: #b6d4f2;
+  --tv-color-success-text: var(--tv-base-color-success-6);
+  --tv-color-success-text-primary: var(--tv-base-color-common-11);
+  --tv-color-success-bg: var(--tv-base-color-success-6);
+  --tv-color-success-bg-light: var(--tv-base-color-success-14);
+  --tv-color-success-bg-1: var(--tv-base-color-success-14);
+  --tv-color-success-border: var(--tv-base-color-success-6);
+  --tv-color-success-border-light: var(--tv-base-color-success-14);
+  --tv-color-success-border-1: var(--tv-base-color-success-14);
+  --tv-color-success-icon: var(--tv-base-color-success-6);
+  --tv-color-error-text: var(--tv-base-color-error-6);
+  --tv-color-error-text-primary: var(--tv-base-color-common-11);
+  --tv-color-error-bg: var(--tv-base-color-error-6);
+  --tv-color-error-bg-1: var(--tv-base-color-error-13);
+  --tv-color-error-bg-light: var(--tv-base-color-error-13);
+  --tv-color-error-border: var(--tv-base-color-error-6);
+  --tv-color-error-border-light: var(--tv-base-color-error-13);
+  --tv-color-error-border-1: var(--tv-base-color-error-13);
+  --tv-color-error-icon: var(--tv-base-color-error-6);
+  --tv-color-warn-text: var(--tv-base-color-warn-6);
+  --tv-color-warn-text-primary: var(--tv-base-color-common-11);
+  --tv-color-warn-bg: var(--tv-base-color-warn-6);
+  --tv-color-warn-bg-light: var(--tv-base-color-warn-2);
+  --tv-color-warn-bg-1: var(--tv-base-color-warn-2);
+  --tv-color-warn-border: var(--tv-base-color-warn-6);
+  --tv-color-warn-border-light: var(--tv-base-color-warn-2);
+  --tv-color-warn-border-1: var(--tv-base-color-warn-2);
+  --tv-color-warn-icon: var(--tv-base-color-warn-6);
+  --tv-color-info-text: var(--tv-base-color-info-6);
+  --tv-color-info-text-primary: var(--tv-base-color-common-11);
+  --tv-color-info-text-1: var(--tv-base-color-info-6);
+  --tv-color-info-bg: var(--tv-base-color-info-6);
+  --tv-color-info-bg-1: var(--tv-base-color-info-2);
+  --tv-color-info-bg-light: var(--tv-base-color-info-2);
+  --tv-color-info-border: var(--tv-base-color-info-6);
+  --tv-color-info-border-light: var(--tv-base-color-info-2);
+  --tv-color-info-border-1: var(--tv-base-color-info-2);
+  --tv-color-info-icon: var(--tv-base-color-info-6);
+  --tv-color-act-primary-text: var(--tv-base-color-brand);
+  --tv-color-act-primary-text-hover: var(--tv-base-color-brand);
+  --tv-color-act-primary-text-active: var(--tv-base-color-brand);
+  --tv-color-act-primary-text-inverse-tint: var(--tv-base-color-common-1);
+  --tv-color-act-primary-text-inverse-tint-hover: var(--tv-base-color-common-1);
+  --tv-color-act-primary-text-inverse-tint-active: var(
+    --tv-base-color-common-1
+  );
+  --tv-color-act-primary-plain-text-hover: var(--tv-base-color-brand);
+  --tv-color-act-primary-bg: var(--tv-base-color-brand);
+  --tv-color-act-primary-bg-hover: var(--tv-base-color-common-9);
+  --tv-color-act-primary-bg-active: var(--tv-base-color-common-9);
+  --tv-color-act-primary-bg-white: var(--tv-base-color-common-1);
+  --tv-color-act-primary-bg-white-hover: var(--tv-base-color-common-1);
+  --tv-color-act-primary-bg-white-active: var(--tv-base-color-common-1);
+  --tv-color-act-primary-border: var(--tv-base-color-brand);
+  --tv-color-act-primary-border-hover: var(--tv-base-color-common-9);
+  --tv-color-act-primary-border-active: var(--tv-base-color-common-9);
+  --tv-color-act-primary-border-light: var(--tv-base-color-common-9);
+  --tv-color-act-primary-border-light-hover: var(--tv-base-color-common-1);
+  --tv-color-act-primary-border-light-active: var(--tv-base-color-common-1);
+  --tv-color-act-primary-border-light-hover-1: var(--tv-base-color-common-7);
+  --tv-color-act-primary-border-light-active-1: var(--tv-base-color-common-7);
+  --tv-color-act-success-text: var(--tv-base-color-success-6);
+  --tv-color-act-success-text-hover: var(--tv-base-color-success-6);
+  --tv-color-act-success-text-active: var(--tv-base-color-success-6);
+  --tv-color-act-success-text-white: var(--tv-base-color-common-1);
+  --tv-color-act-success-text-white-hover: var(--tv-base-color-common-1);
+  --tv-color-act-success-text-white-active: var(--tv-base-color-common-1);
+  --tv-color-act-success-plain-text-hover: var(--tv-base-color-success-6);
+  --tv-color-act-success-bg: var(--tv-base-color-success-6);
+  --tv-color-act-success-bg-hover: var(--tv-base-color-success-5);
+  --tv-color-act-success-bg-active: var(--tv-base-color-success-5);
+  --tv-color-act-success-bg-light: var(--tv-base-color-success-1);
+  --tv-color-act-success-bg-light-hover: var(--tv-base-color-success-1);
+  --tv-color-act-success-bg-light-active: var(--tv-base-color-success-1);
+  --tv-color-act-success-border: var(--tv-base-color-success-6);
+  --tv-color-act-success-border-hover: var(--tv-base-color-success-5);
+  --tv-color-act-success-border-active: var(--tv-base-color-success-5);
+  --tv-color-act-success-border-hover-1: var(--tv-base-color-success-2);
+  --tv-color-act-success-border-active-1: var(--tv-base-color-success-2);
+  --tv-color-act-success-border-light: var(--tv-base-color-success-2);
+  --tv-color-act-success-border-light-hover: var(--tv-base-color-success-1);
+  --tv-color-act-success-border-light-active: var(--tv-base-color-success-1);
+  --tv-color-act-warning-text: var(--tv-base-color-warn-6);
+  --tv-color-act-warning-text-hover: var(--tv-base-color-warn-6);
+  --tv-color-act-warning-text-active: var(--tv-base-color-warn-6);
+  --tv-color-act-warning-text-white: var(--tv-base-color-common-1);
+  --tv-color-act-warning-text-white-hover: var(--tv-base-color-common-1);
+  --tv-color-act-warning-text-white-active: var(--tv-base-color-common-1);
+  --tv-color-act-warning-plain-text-hover: var(--tv-base-color-warn-6);
+  --tv-color-act-warning-bg: var(--tv-base-color-warn-6);
+  --tv-color-act-warning-bg-hover: var(--tv-base-color-warn-5);
+  --tv-color-act-warning-bg-active: var(--tv-base-color-warn-5);
+  --tv-color-act-warning-bg-light: var(--tv-base-color-warn-1);
+  --tv-color-act-warning-bg-light-hover: var(--tv-base-color-warn-1);
+  --tv-color-act-warning-bg-light-active: var(--tv-base-color-warn-1);
+  --tv-color-act-warning-border: var(--tv-base-color-warn-6);
+  --tv-color-act-warning-border-hover: var(--tv-base-color-warn-5);
+  --tv-color-act-warning-border-active: var(--tv-base-color-warn-5);
+  --tv-color-act-warning-border-hover-1: var(--tv-base-color-warn-2);
+  --tv-color-act-warning-border-active-1: var(--tv-base-color-warn-2);
+  --tv-color-act-warning-border-light: var(--tv-base-color-warn-2);
+  --tv-color-act-warning-border-light-hover: var(--tv-base-color-warn-1);
+  --tv-color-act-warning-border-light-active: var(--tv-base-color-warn-1);
+  --tv-color-act-danger-text: var(--tv-base-color-error-6);
+  --tv-color-act-danger-text-hover: var(--tv-base-color-error-6);
+  --tv-color-act-danger-text-active: var(--tv-base-color-error-6);
+  --tv-color-act-danger-text-white: var(--tv-base-color-common-1);
+  --tv-color-act-danger-text-white-hover: var(--tv-base-color-common-1);
+  --tv-color-act-danger-text-white-active: var(--tv-base-color-common-1);
+  --tv-color-act-danger-plain-text-hover: var(--tv-base-color-error-6);
+  --tv-color-act-danger-bg: var(--tv-base-color-error-6);
+  --tv-color-act-danger-bg-hover: var(--tv-base-color-error-5);
+  --tv-color-act-danger-bg-active: var(--tv-base-color-error-5);
+  --tv-color-act-danger-bg-light: var(--tv-base-color-error-1);
+  --tv-color-act-danger-bg-light-hover: var(--tv-base-color-error-1);
+  --tv-color-act-danger-bg-light-active: var(--tv-base-color-error-1);
+  --tv-color-act-danger-border: var(--tv-base-color-error-6);
+  --tv-color-act-danger-border-hover: var(--tv-base-color-error-5);
+  --tv-color-act-danger-border-active: var(--tv-base-color-error-5);
+  --tv-color-act-danger-border-hover-1: var(--tv-base-color-error-2);
+  --tv-color-act-danger-border-active-1: var(--tv-base-color-error-2);
+  --tv-color-act-danger-border-light: var(--tv-base-color-error-2);
+  --tv-color-act-danger-border-light-hover: var(--tv-base-color-error-1);
+  --tv-color-act-danger-border-light-active: var(--tv-base-color-error-1);
+  --tv-color-act-info-text: var(--tv-base-color-info-6);
+  --tv-color-act-info-text-hover: var(--tv-base-color-info-6);
+  --tv-color-act-info-text-active: var(--tv-base-color-info-6);
+  --tv-color-act-info-text-white: var(--tv-base-color-common-1);
+  --tv-color-act-info-text-white-hover: var(--tv-base-color-common-1);
+  --tv-color-act-info-text-white-active: var(--tv-base-color-common-1);
+  --tv-color-act-info-plain-text-hover: var(--tv-base-color-info-6);
+  --tv-color-act-info-bg: var(--tv-base-color-info-6);
+  --tv-color-act-info-bg-hover: var(--tv-base-color-info-5);
+  --tv-color-act-info-bg-active: var(--tv-base-color-info-5);
+  --tv-color-act-info-bg-light: var(--tv-base-color-info-1);
+  --tv-color-act-info-bg-light-hover: var(--tv-base-color-info-1);
+  --tv-color-act-info-bg-light-active: var(--tv-base-color-info-1);
+  --tv-color-act-info-border: var(--tv-base-color-info-6);
+  --tv-color-act-info-border-hover: var(--tv-base-color-info-5);
+  --tv-color-act-info-border-active: var(--tv-base-color-info-5);
+  --tv-color-act-info-border-hover-1: var(--tv-base-color-info-2);
+  --tv-color-act-info-border-active-1: var(--tv-base-color-info-2);
+  --tv-color-act-info-border-light: var(--tv-base-color-info-2);
+  --tv-color-act-info-border-light-hover: var(--tv-base-color-info-1);
+  --tv-color-act-info-border-light-active: var(--tv-base-color-info-1);
+  --tv-color-text: var(--tv-base-color-common-11);
+  --tv-color-text-secondary: var(--tv-base-color-common-9);
+  --tv-color-text-weaken: var(--tv-base-color-common-8);
+  --tv-color-text-placeholder: var(--tv-base-color-common-8);
+  --tv-color-text-disabled: var(--tv-base-color-common-7);
+  --tv-color-text-active: var(--tv-base-color-brand-6);
+  --tv-color-text-important: var(--tv-base-color-common-11);
+  --tv-color-text-link: var(--tv-base-color-brand-6);
+  --tv-color-text-link-hover: var(--tv-base-color-brand-6);
+  --tv-color-plain-text-hover: var(--tv-base-color-common-11);
+  --tv-color-text-control: var(--tv-base-color-common-11);
+  --tv-color-text-inverse: var(--tv-base-color-common-1);
+  --tv-color-text-inverse-tint: var(--tv-base-color-common-1);
+  --tv-color-text-inverse-black: var(--tv-base-color-common-11);
+  --tv-color-text-active-1: var(--tv-base-color-common-11);
+  --tv-color-text-active-2: var(--tv-base-color-info-6);
+  --tv-color-text-active-3: var(--tv-base-color-common-11);
+  --tv-color-text-inverse-active: var(--tv-base-color-common-1);
+  --tv-color-text-hover: var(--tv-base-color-common-11);
+  --tv-color-text-link-1: var(--tv-base-color-common-11);
+  --tv-color-text-link-1-hover: var(--tv-base-color-common-11);
+  --tv-color-icon: var(--tv-base-color-common-8);
+  --tv-color-icon-hover: var(--tv-base-color-common-11);
+  --tv-color-icon-active: var(--tv-base-color-common-11);
+  --tv-color-icon-disabled: var(--tv-base-color-common-7);
+  --tv-color-icon-checked-disabled: var(--tv-base-color-common-6);
+  --tv-color-icon-control: var(--tv-base-color-brand);
+  --tv-color-icon-control-active: var(--tv-base-color-brand-6);
+  --tv-color-icon-control-disabled: var(--tv-base-color-common-6);
+  --tv-color-icon-link: var(--tv-base-color-brand-6);
+  --tv-color-icon-warn-secondary: var(--tv-base-color-warn-secondary-1);
+  --tv-color-icon-inverse: var(--tv-base-color-common-1);
+  --tv-color-icon-inverse-tint: var(--tv-base-color-common-1);
+  --tv-color-no-data-gary-1: var(--tv-base-color-common-4);
+  --tv-color-no-data-gary-2: var(--tv-base-color-common-1);
+  --tv-color-no-data-border: var(--tv-base-color-common-8);
+  --tv-color-no-data-brand: var(--tv-base-color-brand-6);
+  --tv-color-bg: var(--tv-base-color-common-3);
+  --tv-color-bg-primary: var(--tv-base-color-brand);
+  --tv-color-bg-secondary: var(--tv-base-color-common-1);
+  --tv-color-bg-control: var(--tv-base-color-common-7);
+  --tv-color-bg-control-unactive: var(--tv-base-color-common-7);
+  --tv-color-bg-gray-1: var(--tv-base-color-common-2);
+  --tv-color-bg-gray-2: var(--tv-base-color-common-5);
+  --tv-color-bg-header: var(--tv-base-color-common-3);
+  --tv-color-bg-mask: rgba(0, 0, 0, 0.2);
+  --tv-color-bg-mask-block: rgba(255, 255, 255, 0.7);
+  --tv-color-bg-dark: var(--tv-base-color-brand);
+  --tv-color-bg-disabled: var(--tv-base-color-common-4);
+  --tv-color-bg-disabled-control-checked: var(--tv-base-color-common-6);
+  --tv-color-bg-disabled-control-unactive: var(--tv-base-color-common-6);
+  --tv-color-bg-disabled-control-active: var(--tv-base-color-brand-3);
+  --tv-color-bg-hover: var(--tv-base-color-common-3);
+  --tv-color-bg-hover-primary: var(--tv-base-color-common-9);
+  --tv-color-bg-hover-secondary: var(--tv-base-color-common-1);
+  --tv-color-bg-hover-1: var(--tv-base-color-brand-2);
+  --tv-color-bg-hover-2: var(--tv-base-color-common-5);
+  --tv-color-bg-hover-dark: var(--tv-base-color-common-11);
+  --tv-color-bg-active: var(--tv-base-color-common-3);
+  --tv-color-bg-active-control: var(--tv-base-color-brand-6);
+  --tv-color-bg-active-primary: var(--tv-base-color-brand);
+  --tv-color-bg-active-secondary: var(--tv-base-color-common-1);
+  --tv-color-bg-active-emphasize: var(--tv-base-color-brand-2);
+  --tv-color-bg-active-emphasize-light: var(--tv-base-color-brand-1);
+  --tv-color-bg-active-dark: var(--tv-base-color-common-3);
+  --tv-color-bg-2: var(--tv-base-color-common-1);
+  --tv-color-bg-3: var(--tv-base-color-common-1);
+  --tv-color-bg-4: var(--tv-base-color-common-7);
+  --tv-color-bg-progressbar: var(--tv-base-color-success-6);
+  --tv-color-bg-active-emphasize-1: var(--tv-base-color-common-1);
+  --tv-color-bg-container-hover: var(--tv-base-color-common-1);
+  --tv-color-bg-hover-3: var(--tv-base-color-brand-2);
+  --tv-color-bg-hover-4: var(--tv-base-color-common-1);
+  --tv-color-bg-active-primary-1: var(--tv-base-color-common-9);
+  --tv-color-bg-inverse: var(--tv-base-color-common-1);
+  --tv-color-bg-active-control-1: var(--tv-base-color-common-6);
+  --tv-color-bg-5: var(--tv-base-color-common-5);
+  --tv-color-bg-5-active: var(--tv-base-color-common-9);
+  --tv-color-bg-inverse-tint-1: var(--tv-base-color-common-1);
+  --tv-color-bg-disabled-control: var(--tv-base-color-common-7);
+  --tv-color-bg-inverse-disabled: var(--tv-base-color-common-1);
+  --tv-color-bg-dark-1: var(--tv-base-color-common-11);
+  --tv-color-border: var(--tv-base-color-common-7);
+  --tv-color-border-hover: var(--tv-base-color-brand);
+  --tv-color-border-active: var(--tv-base-color-brand);
+  --tv-color-border-active-control: var(--tv-base-color-brand-6);
+  --tv-color-border-disabled: var(--tv-base-color-common-6);
+  --tv-color-border-secondary: var(--tv-base-color-common-9);
+  --tv-color-border-ghost: var(--tv-base-color-common-8);
+  --tv-color-border-ghost-active: var(--tv-base-color-common-6);
+  --tv-color-border-divider: var(--tv-base-color-common-4);
+  --tv-color-border-divider-short: var(--tv-base-color-common-6);
+  --tv-color-border-secondary-hover: var(--tv-base-color-common-7);
+  --tv-color-border-container: var(--tv-base-color-common-4);
+  --tv-color-border-container-hover: var(--tv-base-color-common-1);
+  --tv-color-border-container-active: var(--tv-base-color-brand-6);
+  --tv-color-border-inverse-tint: var(--tv-base-color-common-1);
+  --tv-color-border-1: var(--tv-base-color-common-6);
+  --tv-font-family: "Helvetica", "Arial", "PingFangSC-Regular",
+    "Hiragino Sans GB", "Microsoft YaHei", "微软雅黑", "Microsoft JhengHei";
+  --tv-font-family-1: "Arial", "San Francisco", "Helvetica";
+  --tv-font-size-sm: 12px;
+  --tv-font-size-md: 14px;
+  --tv-font-size-lg: 16px;
+  --tv-font-size-xl: 18px;
+  --tv-font-size-xxl: 20px;
+  --tv-font-size-default: var(--tv-font-size-sm);
+  --tv-font-size-heading-xs: 14px;
+  --tv-font-size-heading-sm: 18px;
+  --tv-font-size-heading-md: 20px;
+  --tv-font-size-heading-lg: 24px;
+  --tv-font-size-heading-xl: 32px;
+  --tv-line-height-number: 1.5;
+  --tv-font-weight-thin: 200;
+  --tv-font-weight-regular: 400;
+  --tv-font-weight-bold: 600;
+  --tv-border-radius-xs: 2px;
+  --tv-border-radius-sm: 4px;
+  --tv-border-radius-md: 6px;
+  --tv-border-radius-lg: 8px;
+  --tv-border-radius-round: 999px;
+  --tv-border-radius-brand: var(--tv-border-radius-round);
+  --tv-border-width: 1px;
+  --tv-space-base: 4px;
+  --tv-space-xs: 2px;
+  --tv-space-sm: var(--tv-space-base);
+  --tv-space-md: calc(var(--tv-space-base) * 2);
+  --tv-space-lg: calc(var(--tv-space-base) * 3);
+  --tv-space-xl: calc(var(--tv-space-base) * 4);
+  --tv-space-xxl: calc(var(--tv-space-base) * 6);
+  --tv-space-xxxl: calc(var(--tv-space-base) * 8);
+  --tv-space-table-x: 1px;
+  --tv-space-table-y: 1px;
+  --tv-size-base: 4px;
+  --tv-size-height-xs: 24px;
+  --tv-size-height-sm: 28px;
+  --tv-size-height-md: 32px;
+  --tv-size-height-lg: 40px;
+  --tv-size-height-xl: 32px;
+  --tv-icon-size: 16px;
+  --tv-shadow-0: 0 4px 16px 0 rgba(0, 0, 0, 0.08);
+  --tv-shadow-1: 0 0 0 0 rgba(0, 0, 0, 0);
+  --tv-shadow-cell-left: -5px 0 5px 0 rgba(0, 0, 0, 0.1);
+  --tv-shadow-cell-right: 5px 0 5px 0 rgba(0, 0, 0, 0.1);
+  --tv-shadow-1-up: 0 -1px 4px 0 rgba(0, 0, 0, 0.08);
+  --tv-shadow-1-down: 0 1px 4px 0 rgba(0, 0, 0, 0.08);
+  --tv-shadow-1-left: -1px 0 4px 0 rgba(0, 0, 0, 0.08);
+  --tv-shadow-1-right: 1px 0 4px 0 rgba(0, 0, 0, 0.08);
+  --tv-shadow-2-up: 0 -2px 12px 0 rgba(0, 0, 0, 0.16);
+  --tv-shadow-2-down: 0 2px 12px 0 rgba(0, 0, 0, 0.16);
+  --tv-shadow-2-left: -2px 0 12px 0 rgba(0, 0, 0, 0.16);
+  --tv-shadow-2-right: 2px 0 12px 0 rgba(0, 0, 0, 0.16);
+  --tv-shadow-3-up: 0 -4px 16px 0 rgba(0, 0, 0, 0.08);
+  --tv-shadow-3-down: 0 4px 16px 0 rgba(0, 0, 0, 0.08);
+  --tv-shadow-3-left: -4px 0 16px 0 rgba(0, 0, 0, 0.08);
+  --tv-shadow-3-right: 4px 0 16px 0 rgba(0, 0, 0, 0.08);
+  --tv-shadow-4-up: 0 -8px 24px 0 rgba(0, 0, 0, 0.16);
+  --tv-shadow-4-down: 0 8px 24px 0 rgba(0, 0, 0, 0.16);
+  --tv-shadow-4-left: -8px 0 24px 0 rgba(0, 0, 0, 0.16);
+  --tv-shadow-4-right: 8px 0 24px 0 rgba(0, 0, 0, 0.16);
+  --tv-size-scrollbar-width: 8px;
+  --tv-size-scrollbar-height: 8px;
+  --tv-border-radius-scrollbar-thumb: 4px;
+  --tv-color-bg-scrollbar-thumb: var(--tv-base-color-common-6);
+  --tv-color-bg-scrollbar-thumb-hover: var(--tv-base-color-common-6);
+  --tv-color-bg-scrollbar-thumb-active: var(--tv-base-color-common-6);
+  --tv-color-bg-scrollbar-track: var(--tv-base-color-common-1);
+  --tv-button-margin-right: 8px;
+  --tv-block-space: 6px;
+}
+h1 {
+  font-size: 28px !important;
+}
+
+h4 {
+  font-size: 16px !important;
+}
+
+/* 按钮相关 */
+.tiny-button {
+  min-width: 10px !important;
+  border: none !important;
+  margin-right: var(--tv-button-margin-right);
+  --tv-Button-padding-x: 12px !important;
+  --tv-Button-min-width: 10px !important;
+  --tv-Button-border-radius: var(--tv-border-radius-sm) !important;
+}
+
+.tiny-button + .tiny-button {
+  margin-left: 0;
+}
+
+.tiny-button.tiny-button--info {
+  height: var(--tv-Button-height) !important;
+  color: var(--tv-base-color-brand) !important;
+  background-color: var(--tv-base-color-common-1);
+  border: 1px solid var(--tv-base-color-brand-2) !important;
+}
+
+.tiny-button.tiny-button--info:hover {
+  background-color: var(--tv-base-color-brand-4) !important;
+  color: var(--tv-base-color-brand-8) !important;
+}
+
+.tiny-button.tiny-button--info > svg > path {
+  fill: var(--tv-base-color-brand) !important;
+}
+
+.tiny-button.tiny-button--primary {
+  background-color: var(--tv-base-color-brand) !important;
+  border-color: var(--tv-base-color-brand) !important;
+}
+
+.tiny-button.tiny-button--primary:hover {
+  background-color: var(--tv-base-color-brand-4) !important;
+  opacity: 0.8 !important;
+}
+
+.tiny-button.tiny-button--primary > svg > path,
+.tiny-button.tiny-button--danger > svg > path {
+  fill: var(--tv-base-color-common-1);
+}
+
+/* .tiny-button.tiny-button--danger {
+  background-color: #ef4444;
+} */
+
+.tiny-button.tiny-button--danger:hover {
+  opacity: 0.8;
+}
+
+/* 表格相关 */
+.tiny-grid {
+  background: transparent;
+}
+
+.tiny-grid.jl-grid {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: transparent;
+}
+
+.tiny-grid.h-full {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+  padding: 8px;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+
+.tiny-grid__body-wrapper {
+  flex: 1;
+  overflow: auto;
+}
+
+.tiny-grid-toolbar .tiny-grid-custom__wrapper,
+.tiny-grid-toolbar .tiny-grid-fullscreen__wrapper,
+.tiny-grid-toolbar .tiny-grid-refresh__wrapper,
+.tiny-grid-toolbar .tiny-grid-tools__wrapper {
+  border: none !important;
+  margin: 0 !important;
+}
+
+.tiny-grid-toolbar .tiny-grid-custom__wrapper:hover,
+.tiny-grid-toolbar .tiny-grid-fullscreen__wrapper:hover,
+.tiny-grid-toolbar .tiny-grid-refresh__wrapper:hover,
+.tiny-grid-toolbar .tiny-grid-tools__wrapper:hover {
+  background-color: var(--tv-base-color-brand-2) !important;
+}
+
+.tiny-grid__wrapper {
+  --tv-Grid-icon-color-active: var(--tv-base-color-brand) !important;
+  --tv-Grid-header-height: var(--tv-size-height-xl) !important;
+  --tv-Grid-bg-color-hover: #fafbfc !important;
+}
+
+.tiny-tabs.tiny-tabs--border-card.tiny-tabs--bottom
+  > .tiny-tabs__header
+  .tiny-tabs__item.is-active:before,
+.tiny-tabs.tiny-tabs--border-card.tiny-tabs--top
+  > .tiny-tabs__header
+  .tiny-tabs__item.is-active:before,
+.tiny-tabs.tiny-tabs--card.tiny-tabs--bottom
+  > .tiny-tabs__header
+  .tiny-tabs__item.is-active:before,
+.tiny-tabs.tiny-tabs--card.tiny-tabs--top
+  > .tiny-tabs__header
+  .tiny-tabs__item.is-active:before {
+  background: var(--tv-base-color-brand) !important;
+}
+
+.tiny-tabs.tiny-tabs--border-card.tiny-tabs--bottom
+  > .tiny-tabs__header
+  .tiny-tabs__item.is-active
+  > span,
+.tiny-tabs.tiny-tabs--border-card.tiny-tabs--top
+  > .tiny-tabs__header
+  .tiny-tabs__item.is-active
+  > span,
+.tiny-tabs.tiny-tabs--card.tiny-tabs--bottom
+  > .tiny-tabs__header
+  .tiny-tabs__item.is-active
+  > span,
+.tiny-tabs.tiny-tabs--card.tiny-tabs--top
+  > .tiny-tabs__header
+  .tiny-tabs__item.is-active
+  > span {
+  color: var(--tv-base-color-brand) !important;
+}
+
+/* 表单 */
+.tiny-form {
+  width: 100%;
+}
+
+.tiny-form-item {
+  --tv-FormItem-margin-bottom: 12px !important;
+}
+
+.tiny-form--inline .tiny-form-item {
+  margin-bottom: var(--tv-FormItem-margin-bottom);
+}
+.tiny-form--inline .tiny-row .tiny-form-item {
+  display: flex !important;
+}
+
+.tiny-form-item .tiny-input__inner:hover,
+.tiny-form-item .tiny-textarea__inner:hover {
+  border-bottom: 1px solid var(--tv-color-border-hover);
+}
+
+.tiny-form-item .tiny-input__inner,
+.tiny-form-item .tiny-input.is-disabled .tiny-input__inner,
+.tiny-form-item .tiny-textarea__inner {
+  border: none;
+  border-bottom: 1px solid transparent;
+  border-radius: 0px;
+  color: #666;
+}
+
+.tiny-form-item .tiny-input.is-disabled .tiny-input__inner {
+  border-radius: 4px;
+}
+
+.menu-tabs .tiny-tabs__nav-scroll .tiny-tabs__item {
+  height: 50px;
+}
+
+.tiny-form-item .tiny-form-item__content {
+  margin: 0px !important;
+  flex: 1;
+  display: flex;
+}
+
+.tiny-form--inline .tiny-form-item__content {
+  display: inline-block !important;
+}
+
+.tiny-form--inline .tiny-form-item__label,
+.tiny-form-item .tiny-form-item__label {
+  width: 100px;
+  padding-right: 14px !important;
+}
+
+.tiny-input {
+  --tv-Input-suffix-padding-right: 40px !important;
+  --tv-Input-suffix-padding-left: 8px !important;
+  --tv-Input-disabled-bg-color: #f3f3f4 !important;
+}
+
+.tiny-drawer .tiny-drawer__main .tiny-drawer__box .tiny-drawer__body {
+  padding: 12px;
+}
+
+.tiny-drawer__header-wrapper {
+  height: 50px;
+}
+
+.tiny-drawer {
+  --tv-Drawer-bg-color: #f5f5f5;
+  --tv-Drawer-head-title-text-color: var(--tv-base-color-brand);
+}
+
+.tiny-drawer
+  .tiny-drawer__main
+  .tiny-drawer__box
+  .tiny-drawer__header-wrapper
+  .tiny-drawer__header {
+  line-height: 50px;
+  padding: 0 !important;
+}
+
+/* jl-*相关 */
+.jl-main {
+  /* height: calc(100vh - 72px); */
+  padding: 10px;
+  background-color: #f5f5f5;
+  overflow-y: auto;
+}
+
+.jl-aside {
+  width: 240px;
+}
+.jl-white-pannel + .jl-card {
+  margin-top: var(--tv-block-space);
+}
+.jl-card {
+  padding: 5px 10px;
+  margin-bottom: var(--tv-block-space);
+  background-color: var(--tv-base-color-common-1);
+  border-radius: 4px;
+}
+
+.jl-card .jl-card-header {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.jl-card .jl-card-header i {
+  margin-right: 5px;
+  color: red;
+}
+
+.jl-toolbar {
+  padding: 8px;
+  background-color: #fff;
+  border-radius: 4px;
+  margin-bottom: var(--tv-block-space);
+}
+
+/* Firefox 兼容 */
+.tiny-tree {
+  scrollbar-width: 0;
+  /* 默认窄滚动条 */
+  scrollbar-color: transparent transparent;
+  /* 默认隐藏 */
+}
+
+.tiny-tree::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+  background: transparent;
+  /* 默认透明隐藏 */
+}
+
+.tiny-dialog-box__wrapper {
+  --tv-DialogBox-padding: 12px;
+}
+
+.tiny-dialog-box .tiny-dialog-box__header .tiny-dialog-box__headerbtn {
+  top: 0px !important;
+  right: 0px !important;
+}
+
+.tiny-dialog-box .tiny-layout .tiny-form-item {
+  display: flex !important;
+  width: 100%;
+}
+
+.tiny-modal {
+  --tv-Modal-box-header-padding-x: 16px !important;
+  --tv-Modal-box-header-padding-top: 16px !important;
+  --tv-Modal-box-header-padding-bottom: 16px !important;
+}
+
+.tiny-layout .tiny-form-item__label {
+  width: 150px;
+}
+
+.tiny-layout .tiny-form-item__content {
+  flex: 1;
+}
+
+.tiny-select.is-disabled .tiny-input__inner,
+.tiny-select.is-display-only .tiny-input__inner {
+  padding-right: 40px !important;
+}
+
+.tiny-grid .tiny-grid-body__column.col__selected:not(.col__checked) {
+  -webkit-box-shadow: unset !important;
+  box-shadow: unset !important;
+}
+
+.tiny-grid-tools__wrapper {
+  width: 50px !important;
+  border: none !important;
+}
+
+.tiny-grid .tiny-pager,
+.tiny-grid + .tiny-pager {
+  padding-top: 8px;
+  background: #fff;
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+input::placeholder,
+textarea::placeholder,
+select::placeholder {
+  color: var(--tv-color-text-placeholder);
+  font-size: var(--tv-font-size-sm);
+  opacity: 1;
+}
+
+/* 覆盖 NProgress 默认样式 */
+#nprogress .bar {
+  background: var(--tv-base-color-brand) !important;
+  height: 2px;
+}
+
+/* 进度条阴影（可选） */
+#nprogress .peg {
+  box-shadow: 0 0 10px var(--tv-base-color-brand),
+    0 0 5px var(--tv-base-color-brand);
+}
+
+/* 加载动画圆圈颜色（如果启用了 spinner） */
+#nprogress .spinner-icon {
+  border-top-color: var(--tv-base-color-brand);
+  border-left-color: var(--tv-base-color-brand-4);
+}
+
+h3 {
+  margin: 8px 0px;
+  font-size: 16px;
+  font-weight: 600;
+}
+/* .tiny-grid.row__highlight .tiny-grid-body__row:hover{
+  cursor: pointer;
+} */
+.tiny-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.tiny-grid-tools__wrapper {
+  display: flex;
+  width: auto !important;
+  padding-right: 0;
+}
+.tiny-grid-toolbar .tiny-grid-tools__wrapper:hover {
+  background-color: transparent !important ;
+}
+.tiny-grid-toolbar .tiny-grid-tools__wrapper > button {
+  margin: 0;
+}
+.tiny-grid-toolbar .tiny-grid-tools__wrapper svg {
+  width: 14px;
+  height: 14px;
+  margin-top: 1px;
+}
+.tiny-grid-toolbar .tiny-grid-tools__wrapper > *:hover {
+  background-color: var(--tv-base-color-brand-2) !important;
+}
+.tiny-fullscreen-full {
+  background: var(--tv-base-color-common-1) !important;
+}
+.tiny-tree-menu .tiny-tree .tiny-tree-node .tiny-tree-node__content:hover,
+.tiny-tree-node__content:hover .tiny-tree-node__content-left {
+  background-color: #dcdcdc !important;
+}
+.tiny-modal__box {
+  width: 80%;
+  left: 50%;
+  transform: translateX(-50%);
+}
